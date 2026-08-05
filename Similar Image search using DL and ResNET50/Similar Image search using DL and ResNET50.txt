@@ -1,0 +1,1 @@
+A Deep Learning Project that was built using ResNET50. This is reverse image search which can search similar objects like the one you upload. Currently I have made this for clothing and accessories but if you use a dataset of, say, furniture, even then it would work. 
